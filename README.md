@@ -47,7 +47,7 @@ List of repositories for the code projects developed for the 42sp common core.
 
 ## Rank 03
 
-* [Codexion]()
+* [Codexion](https://github.com/ferdesmello/codexion)
 
 &emsp; Simulation of coders racing against burnout while competing for scarce USB dongles.
 
@@ -57,4 +57,10 @@ List of repositories for the code projects developed for the 42sp common core.
 
 * [Fly-in]()
 
-&emsp; A drone routing system that navigates multiple autonomous drones from a central base to a target location through a dynamic network. 
+&emsp; A drone routing system that navigates multiple autonomous drones from a central base to a target location through a dynamic network.
+
+## Rank 04
+
+## Rank 05
+
+## Rank 06
