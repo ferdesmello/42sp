@@ -53,11 +53,11 @@ List of repositories for the code projects developed for the 42sp common core.
 
 * [Call Me Maybe]()
 
-&emsp; Translation of natural language prompts into structured function calls with typed arguments using Large Language Models.
+&emsp; Translation of natural language prompts into structured function calls with typed arguments using LLM's.
 
 * [Fly-in]()
 
-&emsp; A drone routing system that navigates multiple autonomous drones from a central base to a target location through a dynamic network.
+&emsp; A routing system that navigates multiple drones from a central base to a target location through a dynamic network.
 
 ## Rank 04
 
